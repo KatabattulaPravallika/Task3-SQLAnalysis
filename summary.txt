@@ -1,0 +1,25 @@
+Task 3 - SQL for Data Analysis
+
+Dataset Used:
+Sample - Superstore.csv
+
+Queries Performed:
+1. SELECT
+2. WHERE
+3. ORDER BY
+4. GROUP BY
+5. SUM()
+6. AVG()
+7. Subquery
+8. View
+
+Insights:
+- Filtered data using WHERE clause.
+- Sorted records using ORDER BY.
+- Calculated category-wise sales using SUM().
+- Calculated region-wise average profit using AVG().
+- Used subqueries for advanced filtering.
+- Created a view for high profit orders.
+
+Tool Used:
+DB Browser for SQLite
